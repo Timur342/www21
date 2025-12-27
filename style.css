@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+}
+header{
+    background-color: blue;
+
+}
+header img{padding: 10px;}
+    header b{
+        color: white; margin: 10px;
+        padding: 20px;
+    }
+    h1{
+         color: rgb(15, 64, 189);
+        text-align: center;
+        border: 10px solid ;blue;
+        border-radius: 50px;
+        }
+        footer{
+             background-color:yellow;
+              padding: 1px;
+        }
+        footer p{background-color: rgb(155, 44, 192);color: white;}
+        .opa{
+            background-color:rgb(255, 0, 0);
+        }
+        h2{
+        color: rgb(122, 3, 251);
+        }
